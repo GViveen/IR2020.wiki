@@ -26,10 +26,16 @@ k, l optimizations:
 ## k = 2/3, l = 1/2
 * ndcg_cut_5            	all	0.5033
 
+## k = 2/3, l = 2/3
+* ndcg_cut_5            	all	0.5033
+
 ## k= 3/4, l = 1/3
 * ndcg_cut_5            	all	0.3954
 
 ## k=3/4, l=1/2
+* ndcg_cut_5            	all	0.5103
+
+## k = 3/4, l = 3/4
 * ndcg_cut_5            	all	0.5103
 
 
