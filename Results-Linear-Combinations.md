@@ -4,6 +4,7 @@
 ## novelty=0.1
 * 0.4566
 * No TextRank: 0.4812
+* No TextRank/Backward: 0.4843
 
 ## novelty=0.25
 * 0.4476
